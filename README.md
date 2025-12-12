@@ -6,12 +6,8 @@
 
 🌱 I'm also learning C# and how to use it with .NET and Blazor.
 
----
-
 ## Tools & Techs
 
 - NextJS, React, Typescript, Tailwind, MongoDB, ExpressJS
-
----
 
 📫 How to reach me: LinkedIn would be best.
